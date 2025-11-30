@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Prime Town • Panel</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="left">
+    <img src="images/logo.png" class="brand">
+    <h2>Prime Town</h2>
+  </div>
+  <div class="right">
+    <span id="welcome"></span>
+    <button class="btn danger" onclick="logout()">خروج</button>
+  </div>
+</header>
+
+<section class="container">
+
+  <!-- إحصائيات -->
+  <div class="stats">
+    <div class="stat">
+      <h3 id="queueCount">0</h3>
+      <span>المنتظرين</span>
+    </div>
+    <div class="stat">
+      <h3 id="lastUpdate">—</h3>
+      <span>آخر تحديث</span>
+    </div>
+    <div class="stat">
+      <h3>ONLINE</h3>
+      <span>Bot Status</span>
+    </div>
+  </div>
+
+  <!-- قائمة الطابور -->
+  <div class="card">
+    <h3>قائمة المنتظرين</h3>
+    <div id="players" class="players-grid"></div>
+  </div>
+
+  <!-- مساحة توسعة مستقبلية -->
+  <div class="card">
+    <h3>ميزات مستقبلية</h3>
+    <div class="future">
+      <span>⚙️ إعدادات</span>
+      <span>📊 تقارير</span>
+      <span>🧑‍💻 حسابات</span>
+      <span>🛡️ حماية</span>
+      <span>📜 سجلات</span>
+      <span>💬 إشعارات</span>
+    </div>
+  </div>
+
+</section>
+
+<script src="js/app.js"></script>
+<script>
+document.getElementById("welcome").innerText =
+"مرحباً بك " + (localStorage.name || "");
+</script>
+</body>
+</html>
